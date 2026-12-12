@@ -1,0 +1,86 @@
+{
+  "cleanUrls": false,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/ueber-uns",
+      "destination": "/index.html#betrieb",
+      "permanent": true
+    },
+    {
+      "source": "/rezessionen",
+      "destination": "/referenzen.html",
+      "permanent": true
+    },
+    {
+      "source": "/karriere",
+      "destination": "/karriere.html",
+      "permanent": true
+    },
+    {
+      "source": "/impressum",
+      "destination": "/impressum.html",
+      "permanent": true
+    },
+    {
+      "source": "/2021/01/28/herzlich-willkommen",
+      "destination": "/index.html",
+      "permanent": true
+    },
+    {
+      "source": "/category/willkommen",
+      "destination": "/index.html",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2022/05/Datenschutzerklaerung.pdf",
+      "destination": "/datenschutz.html",
+      "permanent": true
+    },
+    {
+      "source": "/dokumente/Datenschutzerklaerung.pdf",
+      "destination": "/datenschutz.html",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2022/05/AGB-Allgemeine-Geschaeftsbedingungen.pdf",
+      "destination": "/dokumente/AGB-Allgemeine-Geschaeftsbedingungen.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/rl_gallery/balkone",
+      "destination": "/referenzen.html#balkone",
+      "permanent": true
+    },
+    {
+      "source": "/rl_gallery/treppengelaender",
+      "destination": "/referenzen.html#treppengelaender",
+      "permanent": true
+    },
+    {
+      "source": "/rl_gallery/unterstaende",
+      "destination": "/referenzen.html#unterstaende",
+      "permanent": true
+    },
+    {
+      "source": "/rl_gallery/tore-garteneinzaeunung",
+      "destination": "/referenzen.html#tore-garteneinzaeunung",
+      "permanent": true
+    },
+    {
+      "source": "/rl_gallery/brandschutz-und-tueren",
+      "destination": "/referenzen.html#brandschutz",
+      "permanent": true
+    },
+    {
+      "source": "/rl_gallery/vordaecher-ueberdachungen",
+      "destination": "/referenzen.html#vordaecher-ueberdachungen",
+      "permanent": true
+    },
+    {
+      "source": "/rl_gallery/sonstiges",
+      "destination": "/referenzen.html#sonstiges",
+      "permanent": true
+    }
+  ]
+}
